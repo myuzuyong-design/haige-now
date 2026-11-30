@@ -1,1 +1,1 @@
-{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"最小モード（ピル）から元に戻せなくなる不具合を直しました。ピル右端の「開く」ボタンからも確実に戻れます。あわせて、アプリ更新後に古いカウンター表示が残らないよう対策しました。","versionCode":8,"versionName":"1.7"}
+{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"最小表示から通常表示に戻せなくなる不具合を根本から直しました。最小表示には大きな「通常表示に戻す」ボタンを付け、タップで必ず戻れます。表示の仕組み自体も作り替えたので、パネルが細いバー状に潰れることも無くなります。","versionCode":9,"versionName":"1.8"}
