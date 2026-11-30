@@ -1,1 +1,1 @@
-{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"最小モードを追加しました：カウンターの「―」でピル型の極小表示（ぶどう数と自動カウントの印だけ）になり、タップで戻ります。ドラッグ移動とピンチ拡縮も効きます。さらに、カウンターを閉じても自動検出だけをバックグラウンドで続けられるようになりました（通知から表示・停止ができます）。アプリ画面からも検出の開始・停止ができます。","versionCode":7,"versionName":"1.6"}
+{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"最小モード（ピル）から元に戻せなくなる不具合を直しました。ピル右端の「開く」ボタンからも確実に戻れます。あわせて、アプリ更新後に古いカウンター表示が残らないよう対策しました。","versionCode":8,"versionName":"1.7"}
