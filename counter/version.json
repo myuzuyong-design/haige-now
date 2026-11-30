@@ -1,1 +1,1 @@
-{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"ボタンが色分けされて見やすくなりました。当たりからのG数（150で警戒・200で終了）と45枚投入のカウントも追加。","versionCode":4,"versionName":"1.3"}
+{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"ぶどう払い出し音の自動カウント（検証中）を追加しました。アプリ画面でマイク許可と感度を設定し、カウンター画面の「自動カウント」をONにすると自動で+1します。検出精度はまだ検証できていません。必ずタップと併用してください。","versionCode":5,"versionName":"1.4"}
