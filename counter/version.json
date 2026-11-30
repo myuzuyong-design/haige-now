@@ -1,1 +1,1 @@
-{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"カウンターを2本指ピンチで拡大・縮小できるようにしました（0.5〜1.2倍、大きさは保存されます）。「¥1,000投資」ボタンを追加し、「45枚入れた」と分けて箱の枚数を計算します。ぶどうが増えると確認音が鳴り、数字が大きく弾みます（音はアプリ設定でOFFにできます）。","versionCode":6,"versionName":"1.5"}
+{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"最小モードを追加しました：カウンターの「―」でピル型の極小表示（ぶどう数と自動カウントの印だけ）になり、タップで戻ります。ドラッグ移動とピンチ拡縮も効きます。さらに、カウンターを閉じても自動検出だけをバックグラウンドで続けられるようになりました（通知から表示・停止ができます）。アプリ画面からも検出の開始・停止ができます。","versionCode":7,"versionName":"1.6"}
