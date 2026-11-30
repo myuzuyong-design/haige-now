@@ -1,1 +1,1 @@
-{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"ぶどう払い出し音の自動カウント（検証中）を追加しました。アプリ画面でマイク許可と感度を設定し、カウンター画面の「自動カウント」をONにすると自動で+1します。検出精度はまだ検証できていません。必ずタップと併用してください。","versionCode":5,"versionName":"1.4"}
+{"apkUrl":"https://myuzuyong-design.github.io/haige-now/counter/budou-counter.apk","notes":"カウンターを2本指ピンチで拡大・縮小できるようにしました（0.5〜1.2倍、大きさは保存されます）。「¥1,000投資」ボタンを追加し、「45枚入れた」と分けて箱の枚数を計算します。ぶどうが増えると確認音が鳴り、数字が大きく弾みます（音はアプリ設定でOFFにできます）。","versionCode":6,"versionName":"1.5"}
